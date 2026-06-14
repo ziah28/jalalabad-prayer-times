@@ -1,0 +1,9 @@
+{
+  "name": "Jalalabad Jamay Masjid",
+  "short_name": "JJM Prayer",
+  "display": "standalone",
+  "start_url": "./index.html",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "orientation": "portrait"
+}
